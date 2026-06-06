@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "quote": "Quote",
+    "cart": "Cart"
+  },
+  "home": {
+    "heroTitle": "Premium printing & advertising in Morocco",
+    "heroSub": "Business cards, signage, packaging and POS — fast quotes, pro quality.",
+    "ctaQuote": "Request a quote",
+    "ctaCatalog": "Browse catalog",
+    "featured": "Popular products",
+    "trust1": "Quote within 24h",
+    "trust2": "Nationwide delivery",
+    "trust3": "Guaranteed quality"
+  },
+  "products": {
+    "title": "Catalog",
+    "subtitle": "Professional printing for businesses and brands in Morocco.",
+    "empty": "No products available yet.",
+    "details": "Details",
+    "from": "From",
+    "days": "business days",
+    "addToCart": "Add to cart",
+    "quantity": "Quantity",
+    "finish": "Finish",
+    "finishMat": "Matte",
+    "finishGloss": "Gloss (+15%)",
+    "estimated": "Estimated lead time"
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Your cart is empty",
+    "emptySub": "Browse the catalog to get started.",
+    "browse": "View products",
+    "summary": "Summary",
+    "subtotal": "Subtotal",
+    "note": "Final price will be confirmed after quote validation.",
+    "requestQuote": "Request a quote"
+  },
+  "quote": {
+    "title": "Quote request",
+    "subtitle": "Describe your project — our team responds within 24h.",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "company": "Company",
+    "city": "City",
+    "notes": "Notes",
+    "itemsIncluded": "{count} item(s) will be included in this quote.",
+    "submit": "Submit quote request",
+    "submitting": "Sending...",
+    "success": "Request sent",
+    "reference": "Reference",
+    "whatsapp": "Contact on WhatsApp",
+    "back": "Back to catalog"
+  }
+}

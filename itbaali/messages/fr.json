@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "products": "Produits",
+    "quote": "Devis",
+    "cart": "Panier"
+  },
+  "home": {
+    "heroTitle": "Impression & publicité premium au Maroc",
+    "heroSub": "Cartes de visite, signalétique, packaging et PLV — devis rapide, qualité professionnelle.",
+    "ctaQuote": "Demander un devis",
+    "ctaCatalog": "Voir le catalogue",
+    "featured": "Produits populaires",
+    "trust1": "Devis sous 24h",
+    "trust2": "Livraison nationale",
+    "trust3": "Qualité garantie"
+  },
+  "products": {
+    "title": "Catalogue",
+    "subtitle": "Impression professionnelle pour entreprises et marques au Maroc.",
+    "empty": "Aucun produit pour le moment.",
+    "details": "Détails",
+    "from": "À partir de",
+    "days": "jours ouvrés",
+    "addToCart": "Ajouter au panier",
+    "quantity": "Quantité",
+    "finish": "Finition",
+    "finishMat": "Mat",
+    "finishGloss": "Brillant (+15%)",
+    "estimated": "Délai estimé"
+  },
+  "cart": {
+    "title": "Panier",
+    "empty": "Votre panier est vide",
+    "emptySub": "Parcourez le catalogue pour commencer.",
+    "browse": "Voir les produits",
+    "summary": "Récapitulatif",
+    "subtotal": "Sous-total",
+    "note": "Le prix final sera confirmé après validation du devis.",
+    "requestQuote": "Demander un devis"
+  },
+  "quote": {
+    "title": "Demande de devis",
+    "subtitle": "Décrivez votre projet — notre équipe vous répond sous 24h.",
+    "name": "Nom complet",
+    "email": "Email",
+    "phone": "Téléphone",
+    "company": "Entreprise",
+    "city": "Ville",
+    "notes": "Notes",
+    "itemsIncluded": "{count} article(s) seront inclus dans ce devis.",
+    "submit": "Envoyer la demande de devis",
+    "submitting": "Envoi...",
+    "success": "Demande envoyée",
+    "reference": "Référence",
+    "whatsapp": "Contacter sur WhatsApp",
+    "back": "Retour au catalogue"
+  }
+}
